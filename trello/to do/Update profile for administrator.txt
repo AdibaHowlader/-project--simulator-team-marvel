@@ -1,0 +1,1 @@
+As an administrator, I want to update my profile information so that incorrect or outdated data can be corrected.

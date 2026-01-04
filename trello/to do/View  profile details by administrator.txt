@@ -1,0 +1,1 @@
+As an administrator, I want to view my own profile details so that I can see the information provided during registration.
